@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.traffic.simulator.app.concurrency.IntersectionLockStressTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-03-18T03:10:51.084Z" hostname="HIGAWATERU-PC" time="0.353">
+  <properties/>
+  <testcase name="shouldNotAllowMoreThanOneVehicleInsideIntersection()" classname="com.traffic.simulator.app.concurrency.IntersectionLockStressTest" time="0.353"/>
+  <system-out><![CDATA[Xe C1 đã VÀO giao lộ
+Xe C1 đã RA khỏi giao lộ
+Xe C0 đã VÀO giao lộ
+Xe C0 đã RA khỏi giao lộ
+Xe C2 đã VÀO giao lộ
+Xe C2 đã RA khỏi giao lộ
+Xe C9 đã VÀO giao lộ
+Xe C9 đã RA khỏi giao lộ
+Xe C5 đã VÀO giao lộ
+Xe C5 đã RA khỏi giao lộ
+Xe C6 đã VÀO giao lộ
+Xe C6 đã RA khỏi giao lộ
+Xe C3 đã VÀO giao lộ
+Xe C3 đã RA khỏi giao lộ
+Xe C4 đã VÀO giao lộ
+Xe C4 đã RA khỏi giao lộ
+Xe C10 đã VÀO giao lộ
+Xe C10 đã RA khỏi giao lộ
+Xe C14 đã VÀO giao lộ
+Xe C14 đã RA khỏi giao lộ
+Xe C15 đã VÀO giao lộ
+Xe C15 đã RA khỏi giao lộ
+Xe C7 đã VÀO giao lộ
+Xe C7 đã RA khỏi giao lộ
+Xe C8 đã VÀO giao lộ
+Xe C8 đã RA khỏi giao lộ
+Xe C12 đã VÀO giao lộ
+Xe C12 đã RA khỏi giao lộ
+Xe C13 đã VÀO giao lộ
+Xe C13 đã RA khỏi giao lộ
+Xe C11 đã VÀO giao lộ
+Xe C11 đã RA khỏi giao lộ
+Xe C16 đã VÀO giao lộ
+Xe C16 đã RA khỏi giao lộ
+Xe C17 đã VÀO giao lộ
+Xe C17 đã RA khỏi giao lộ
+Xe C18 đã VÀO giao lộ
+Xe C18 đã RA khỏi giao lộ
+Xe C19 đã VÀO giao lộ
+Xe C19 đã RA khỏi giao lộ
+Xe C20 đã VÀO giao lộ
+Xe C20 đã RA khỏi giao lộ
+Xe C21 đã VÀO giao lộ
+Xe C21 đã RA khỏi giao lộ
+Xe C22 đã VÀO giao lộ
+Xe C22 đã RA khỏi giao lộ
+Xe C23 đã VÀO giao lộ
+Xe C23 đã RA khỏi giao lộ
+Xe C24 đã VÀO giao lộ
+Xe C24 đã RA khỏi giao lộ
+Xe C25 đã VÀO giao lộ
+Xe C25 đã RA khỏi giao lộ
+Xe C26 đã VÀO giao lộ
+Xe C26 đã RA khỏi giao lộ
+Xe C27 đã VÀO giao lộ
+Xe C27 đã RA khỏi giao lộ
+Xe C28 đã VÀO giao lộ
+Xe C28 đã RA khỏi giao lộ
+Xe C29 đã VÀO giao lộ
+Xe C29 đã RA khỏi giao lộ
+Xe C30 đã VÀO giao lộ
+Xe C30 đã RA khỏi giao lộ
+Xe C31 đã VÀO giao lộ
+Xe C31 đã RA khỏi giao lộ
+Xe C32 đã VÀO giao lộ
+Xe C32 đã RA khỏi giao lộ
+Xe C33 đã VÀO giao lộ
+Xe C33 đã RA khỏi giao lộ
+Xe C34 đã VÀO giao lộ
+Xe C34 đã RA khỏi giao lộ
+Xe C35 đã VÀO giao lộ
+Xe C35 đã RA khỏi giao lộ
+Xe C36 đã VÀO giao lộ
+Xe C36 đã RA khỏi giao lộ
+Xe C37 đã VÀO giao lộ
+Xe C37 đã RA khỏi giao lộ
+Xe C38 đã VÀO giao lộ
+Xe C38 đã RA khỏi giao lộ
+Xe C39 đã VÀO giao lộ
+Xe C39 đã RA khỏi giao lộ
+Xe C40 đã VÀO giao lộ
+Xe C40 đã RA khỏi giao lộ
+Xe C41 đã VÀO giao lộ
+Xe C41 đã RA khỏi giao lộ
+Xe C42 đã VÀO giao lộ
+Xe C42 đã RA khỏi giao lộ
+Xe C43 đã VÀO giao lộ
+Xe C43 đã RA khỏi giao lộ
+Xe C44 đã VÀO giao lộ
+Xe C44 đã RA khỏi giao lộ
+Xe C45 đã VÀO giao lộ
+Xe C45 đã RA khỏi giao lộ
+Xe C46 đã VÀO giao lộ
+Xe C46 đã RA khỏi giao lộ
+Xe C47 đã VÀO giao lộ
+Xe C47 đã RA khỏi giao lộ
+Xe C48 đã VÀO giao lộ
+Xe C48 đã RA khỏi giao lộ
+Xe C49 đã VÀO giao lộ
+Xe C49 đã RA khỏi giao lộ
+Xe C50 đã VÀO giao lộ
+Xe C50 đã RA khỏi giao lộ
+Xe C51 đã VÀO giao lộ
+Xe C51 đã RA khỏi giao lộ
+Xe C52 đã VÀO giao lộ
+Xe C52 đã RA khỏi giao lộ
+Xe C53 đã VÀO giao lộ
+Xe C53 đã RA khỏi giao lộ
+Xe C54 đã VÀO giao lộ
+Xe C54 đã RA khỏi giao lộ
+Xe C55 đã VÀO giao lộ
+Xe C55 đã RA khỏi giao lộ
+Xe C56 đã VÀO giao lộ
+Xe C56 đã RA khỏi giao lộ
+Xe C57 đã VÀO giao lộ
+Xe C57 đã RA khỏi giao lộ
+Xe C58 đã VÀO giao lộ
+Xe C58 đã RA khỏi giao lộ
+Xe C59 đã VÀO giao lộ
+Xe C59 đã RA khỏi giao lộ
+Xe C60 đã VÀO giao lộ
+Xe C60 đã RA khỏi giao lộ
+Xe C61 đã VÀO giao lộ
+Xe C61 đã RA khỏi giao lộ
+Xe C62 đã VÀO giao lộ
+Xe C62 đã RA khỏi giao lộ
+Xe C63 đã VÀO giao lộ
+Xe C63 đã RA khỏi giao lộ
+Xe C64 đã VÀO giao lộ
+Xe C64 đã RA khỏi giao lộ
+Xe C65 đã VÀO giao lộ
+Xe C65 đã RA khỏi giao lộ
+Xe C66 đã VÀO giao lộ
+Xe C66 đã RA khỏi giao lộ
+Xe C67 đã VÀO giao lộ
+Xe C67 đã RA khỏi giao lộ
+Xe C68 đã VÀO giao lộ
+Xe C68 đã RA khỏi giao lộ
+Xe C69 đã VÀO giao lộ
+Xe C69 đã RA khỏi giao lộ
+Xe C70 đã VÀO giao lộ
+Xe C70 đã RA khỏi giao lộ
+Xe C71 đã VÀO giao lộ
+Xe C71 đã RA khỏi giao lộ
+Xe C72 đã VÀO giao lộ
+Xe C72 đã RA khỏi giao lộ
+Xe C73 đã VÀO giao lộ
+Xe C73 đã RA khỏi giao lộ
+Xe C74 đã VÀO giao lộ
+Xe C74 đã RA khỏi giao lộ
+Xe C75 đã VÀO giao lộ
+Xe C75 đã RA khỏi giao lộ
+Xe C76 đã VÀO giao lộ
+Xe C76 đã RA khỏi giao lộ
+Xe C77 đã VÀO giao lộ
+Xe C77 đã RA khỏi giao lộ
+Xe C78 đã VÀO giao lộ
+Xe C78 đã RA khỏi giao lộ
+Xe C79 đã VÀO giao lộ
+Xe C79 đã RA khỏi giao lộ
+Xe C80 đã VÀO giao lộ
+Xe C80 đã RA khỏi giao lộ
+Xe C81 đã VÀO giao lộ
+Xe C81 đã RA khỏi giao lộ
+Xe C82 đã VÀO giao lộ
+Xe C82 đã RA khỏi giao lộ
+Xe C83 đã VÀO giao lộ
+Xe C83 đã RA khỏi giao lộ
+Xe C84 đã VÀO giao lộ
+Xe C84 đã RA khỏi giao lộ
+Xe C85 đã VÀO giao lộ
+Xe C85 đã RA khỏi giao lộ
+Xe C86 đã VÀO giao lộ
+Xe C86 đã RA khỏi giao lộ
+Xe C87 đã VÀO giao lộ
+Xe C87 đã RA khỏi giao lộ
+Xe C88 đã VÀO giao lộ
+Xe C88 đã RA khỏi giao lộ
+Xe C89 đã VÀO giao lộ
+Xe C89 đã RA khỏi giao lộ
+Xe C90 đã VÀO giao lộ
+Xe C90 đã RA khỏi giao lộ
+Xe C91 đã VÀO giao lộ
+Xe C91 đã RA khỏi giao lộ
+Xe C92 đã VÀO giao lộ
+Xe C92 đã RA khỏi giao lộ
+Xe C93 đã VÀO giao lộ
+Xe C93 đã RA khỏi giao lộ
+Xe C94 đã VÀO giao lộ
+Xe C94 đã RA khỏi giao lộ
+Xe C95 đã VÀO giao lộ
+Xe C95 đã RA khỏi giao lộ
+Xe C96 đã VÀO giao lộ
+Xe C96 đã RA khỏi giao lộ
+Xe C97 đã VÀO giao lộ
+Xe C97 đã RA khỏi giao lộ
+Xe C98 đã VÀO giao lộ
+Xe C98 đã RA khỏi giao lộ
+Xe C99 đã VÀO giao lộ
+Xe C99 đã RA khỏi giao lộ
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
